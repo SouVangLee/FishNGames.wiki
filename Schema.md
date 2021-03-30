@@ -16,17 +16,17 @@
 
 ## Products
 
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `name`          | string        | not null, indexed     |
-| `price`         | integer       | not null, indexed     |
-| `rating`        | integer       | not null              |
-| `description`   | string        | not null              |
-| `category_id`   | string        | not null, indexed     |
-| `seller_id`     | integer       | not null, indexed     |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column name** | **data type** | **details**              |
+|-----------------|---------------|--------------------------|
+| `id`            | integer       | not null, primary key    |
+| `name`          | string        | not null, indexed        |
+| `price`         | integer       | not null, indexed        |
+| `rating`        | integer       | not null                 |
+| `description`   | text          | not null                 |
+| `category_id`   | integer       | not null, indexed, unique|
+| `seller_id`     | integer       | not null, indexed, unique|
+| `created_at`    | datetime      | not null                 |
+| `updated_at`    | datetime      | not null                 |
 
 - index on `name`
 - index on `price`
@@ -39,14 +39,36 @@
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
 | `review`        | text          | not null                  |
-| `product_id`    | integer       | not null, indexed, unique |
+| `product_id`    | integer       | not null, indexed         |
 | `rating`        | integer       | not null, indexed, unique |
-| `reviewer_id`   | integer       | not null, indexed, unique |
+| `reviewer_id`   | integer       | not null, indexed         |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-- index on `product_id, unique: true`
+- index on `product_id`
 - index on `rating, unique: true`
-- index on `reviewer_id, unique: true`
+- index on `reviewer_id`
+- index on `[product_id, reviewer_id] unique: true`
 
-##
+## Category
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `name`          | string        | not null              |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
+## Popular
+
+| **column name**      | **data type** | **details**               |
+|----------------------|---------------|---------------------------|
+| `id`                 | integer       | not null, primary key     |
+| `popular_user_id`    | integer       | not null, indexed, unique |
+| `popular_product_id` | integer       | not null, indexed, unique |
+| `created_at`         | datetime      | not null                  |
+| `updated_at`         | datetime      | not null                  |
+
+- index on `popular_user_id, unique: true`
+- index on `popular_product_id, unique: true`
+
