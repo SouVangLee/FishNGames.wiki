@@ -13,6 +13,8 @@
 
 - index on `email, unique: true`
 - index on `session_token, unique: true`
+- A user(seller) has many products
+- A user has many reviews
 
 ## Products
 
@@ -32,6 +34,9 @@
 - index on `price`
 - index on `category_id, unique: true`
 - index on `seller_id, unique: true`
+- A product belongs to a category
+- A product belongs to a user(seller)
+- A product has many reviews
 
 ## Reviews
 
@@ -49,6 +54,8 @@
 - index on `rating, unique: true`
 - index on `reviewer_id`
 - index on `[product_id, reviewer_id] unique: true`
+- A review belongs to a user
+- A review belongs to a product
 
 ## Category
 
@@ -58,6 +65,23 @@
 | `name`          | string        | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
+
+- A category has many products
+
+## CartItems
+
+| **column name** | **data type** | **details**               |
+|-----------------|---------------|---------------------------|
+| `id`            | integer       | not null, primary key     |
+| `user_id`       | integer       | not null, indexed, unique |
+| `product_id`    | integer       | not null, indexed, unique |
+| `quantity`      | integer       | not null                  |
+| `created_at`    | datetime      | not null                  |
+| `updated_at`    | datetime      | not null                  |
+
+- index on `user_id, unique: true`
+- index on `product_id, unique: true`
+- index on `quantity`
 
 ## Popular
 
