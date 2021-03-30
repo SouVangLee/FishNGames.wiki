@@ -2,5 +2,5 @@ Welcome to the FishNGames wiki!
 
 # FishNGames Design Documents
 
-- MVP List
-- Schema
+- [MVP List](https://github.com/SouVangLee/FishNGames/wiki/MVP-List)
+- [Schema](https://github.com/SouVangLee/FishNGames/wiki/Schema)
