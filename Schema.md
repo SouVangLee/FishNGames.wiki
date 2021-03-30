@@ -24,6 +24,7 @@
 | `id`            | integer       | not null, primary key    |
 | `name`          | string        | not null, indexed        |
 | `price`         | integer       | not null, indexed        |
+| `quantity`      | integer       | not null
 | `rating`        | integer       | not null                 |
 | `description`   | text          | not null                 |
 | `category_id`   | integer       | not null, indexed, unique|
