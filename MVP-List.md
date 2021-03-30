@@ -19,6 +19,7 @@
 - Users can give a rating between 1-5 stars.
 - Users can only write a review on products they have purchased.
 - Reviews will be shown below each product.
+- Guests/Demo Users cannot leave a review.
 
 ## 6. Search (Due 4/16/2021, 2 Days)
 - Users/Guests can search for any product.
