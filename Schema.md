@@ -83,7 +83,7 @@
 - index on `product_id, unique: true`
 - index on `quantity`
 
-## Popular
+## PopularItems
 
 | **column name**      | **data type** | **details**               |
 |----------------------|---------------|---------------------------|
