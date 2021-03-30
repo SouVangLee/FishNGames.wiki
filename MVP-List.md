@@ -23,7 +23,7 @@
 
 ## 6. Search (Due 4/16/2021, 2 Days)
 - Users/Guests can search for any product.
-- Users/Guests may search through a filter for a specific category/price/item
+- Users/Guests may search through a filter for a specific category/price/item.
 
 ## 7. Production README (Due 4/17/2021, 0.5 Days)
 
