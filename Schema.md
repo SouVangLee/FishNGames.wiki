@@ -85,16 +85,15 @@
 - index on `quantity`
 - A cart belongs to a user
 
-## PopularItems
+## Favorites
 
-| **column name**      | **data type** | **details**               |
-|----------------------|---------------|---------------------------|
-| `id`                 | integer       | not null, primary key     |
-| `popular_user_id`    | integer       | not null, indexed, unique |
-| `popular_product_id` | integer       | not null, indexed, unique |
-| `created_at`         | datetime      | not null                  |
-| `updated_at`         | datetime      | not null                  |
+| **column name**       | **data type** | **details**               |
+|-----------------------|---------------|---------------------------|
+| `id`                  | integer       | not null, primary key     |
+| `favorite_user_id`    | integer       | not null, indexed, unique |
+| `favorite_product_id` | integer       | not null, indexed, unique |
+| `created_at`          | datetime      | not null                  |
+| `updated_at`          | datetime      | not null                  |
 
-- index on `popular_user_id, unique: true`
-- index on `popular_product_id, unique: true`
-
+- index on `favorite_user_id, unique: true`
+- index on `favorite_product_id, unique: true`
