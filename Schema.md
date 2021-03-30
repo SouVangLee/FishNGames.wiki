@@ -15,6 +15,7 @@
 - index on `session_token, unique: true`
 - A user(seller) has many products
 - A user has many reviews
+- A user has one cart
 
 ## Products
 
@@ -82,6 +83,7 @@
 - index on `user_id, unique: true`
 - index on `product_id, unique: true`
 - index on `quantity`
+- A cart belongs to a user
 
 ## PopularItems
 
