@@ -4,15 +4,15 @@
 
     users: {
       1: {
-        email: banana@yahoo.com,
-        first_name: "Tommy",
-        last_name: "Lee"
+        email: airbender@yahoo.com,
+        first_name: "Aang",
+        last_name: "Airbender"
       },
 
       2: {
-        email: firenation@yahoo.com,
+        email: firenation@gmail.com,
         first_name: "Zuko",
-        last_name: "Bender"
+        last_name: "Firebender"
       }
     },
 
@@ -56,7 +56,7 @@
         product_id: 115,
         reviewer_id: 172,
         rating: 2,
-        review: "These boots were not comfortable at all."
+        review: "These boots were not comfortable at all!"
       }
     },
 
@@ -72,7 +72,7 @@
       }
     },
 
-    carts: {
+    cartItems: {
       1: {
         id: 1,
         product_id: 92,
