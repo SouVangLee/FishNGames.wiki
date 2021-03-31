@@ -70,7 +70,7 @@
 
 - A category has many products
 
-## Cart
+## Carts
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
