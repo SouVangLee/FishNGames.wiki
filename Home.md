@@ -4,3 +4,4 @@ Welcome to the FishNGames wiki!
 
 - [MVP List](https://github.com/SouVangLee/FishNGames/wiki/MVP-List)
 - [Schema](https://github.com/SouVangLee/FishNGames/wiki/Schema)
+- [Sample State](https://github.com/SouVangLee/FishNGames/wiki/Sample-State)
