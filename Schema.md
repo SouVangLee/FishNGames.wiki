@@ -59,7 +59,7 @@
 - A review belongs to a user
 - A review belongs to a product
 
-## Category
+## Categories
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
