@@ -1,5 +1,4 @@
-## Users
-
+## `users`
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
@@ -17,14 +16,13 @@
 - A user has many reviews
 - A user has one cart
 
-## Products
-
+## `products`
 | **column name** | **data type** | **details**              |
 |-----------------|---------------|--------------------------|
 | `id`            | integer       | not null, primary key    |
 | `name`          | string        | not null, indexed        |
-| `price`         | integer       | not null, indexed        |
-| `quantity`      | integer       | not null
+| `price`         | integer       | not null                 |
+| `quantity`      | integer       | not null                 |
 | `rating`        | integer       | not null                 |
 | `description`   | text          | not null                 |
 | `category_id`   | integer       | not null, indexed, unique|
@@ -40,26 +38,25 @@
 - A product belongs to a user(seller)
 - A product has many reviews
 
-## Reviews
-
+## `reviews`
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
 | `review`        | text          | not null                  |
 | `product_id`    | integer       | not null, indexed         |
-| `rating`        | integer       | not null, indexed, unique |
+| `rating`        | integer       | not null, indexed         |
 | `reviewer_id`   | integer       | not null, indexed         |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
 - index on `product_id`
-- index on `rating, unique: true`
+- index on `rating`
 - index on `reviewer_id`
 - index on `[product_id, reviewer_id] unique: true`
 - A review belongs to a user
 - A review belongs to a product
 
-## Categories
+## `categories`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
@@ -70,7 +67,7 @@
 
 - A category has many products
 
-## Carts
+## `carts`
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -86,7 +83,7 @@
 - index on `quantity`
 - A cart belongs to a user
 
-## Favorites
+## `favorites`
 
 | **column name**       | **data type** | **details**               |
 |-----------------------|---------------|---------------------------|
