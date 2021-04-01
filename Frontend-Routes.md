@@ -8,13 +8,22 @@
   * `CartShow`
 - `/fishing`
   * `FishingShow`
+  * `/fishing/:productId`
 - `/camping`
   * `CampingShow`
+  * `/camping/:productId`
 - `/boating`
   * `BoatingShow`
+  * `/boating/:productId`
 - `/hunting`
   * `HuntingShow`
+  * `/hunting/:productId`
 - `/clothing`
   * `ClothingShow`
+  * `/clothing/:productId`
 - `/footwear`
   * `FootwearShow`
+  * `/footwear/:productId`
+- `/search/{searchInput}`
+- `/favorites`
+  * `FavoriteShow`
