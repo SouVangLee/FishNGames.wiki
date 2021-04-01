@@ -104,6 +104,8 @@
 
   session: { currentUserId: 52 },
 
+  ui: { modal: true/false },
+
   errors: {
     login: ["You have entered in an invalid email and/or password. Please try again."],
     signupForm: ["Please fill out the form completely!"],
