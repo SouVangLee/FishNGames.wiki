@@ -1,4 +1,5 @@
 # MVP List
+FishNGames, a BassProShop clone, is a website that allows users to purchase products that pertain to outdoor activities such as fishing, camping, and hunting. 
 
 ## 1. Hosting on Heroku (Due 04/05/2021, 1 Day)
 
