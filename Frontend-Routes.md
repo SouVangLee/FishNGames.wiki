@@ -6,3 +6,15 @@
   * `SessionForm`
 - `/cart`
   * `CartShow`
+- `/fishing`
+  * `FishingShow`
+- `/camping`
+  * `CampingShow`
+- `/boating`
+  * `BoatingShow`
+- `/hunting`
+  * `HuntingShow`
+- `/clothing`
+  * `ClothingShow`
+- `/footwear`
+  * `FootwearShow`
