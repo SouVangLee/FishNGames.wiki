@@ -13,7 +13,7 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 - A user has many reviews
-- A user has one cart
+- A user has many cartItems
 
 ## `products`
 | **column name** | **data type** | **details**              |
@@ -59,7 +59,7 @@
 
 - A category has many products
 
-## `carts`
+## `cartItems`
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -71,7 +71,7 @@
 | `updated_at`    | datetime      | not null                  |
 
 - index on `[user_id, product_id], unique: true`
-- A cart belongs to a user
+- A cartItem belongs to a user
 
 ## `orders`
 
@@ -83,7 +83,7 @@
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 - `user_id` references `users`
-- `cart_id` references `carts`
+- `cart_id` references `cartItems`
 
 ## `favorites`
 
