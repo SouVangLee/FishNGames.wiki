@@ -12,7 +12,6 @@
 
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- A user(seller) has many products
 - A user has many reviews
 - A user has one cart
 
@@ -23,17 +22,14 @@
 | `name`          | string        | not null, indexed        |
 | `price`         | integer       | not null                 |
 | `quantity`      | integer       | not null                 |
-| `rating`        | integer       | not null                 |
 | `description`   | text          | not null                 |
 | `category_id`   | integer       | not null, foreign key    |
-| `seller_id`     | integer       | not null, foreign key    |
 | `created_at`    | datetime      | not null                 |
 | `updated_at`    | datetime      | not null                 |
 
 - index on `name`
 - index on `price`
 - A product belongs to a category
-- A product belongs to a user(seller)
 - A product has many reviews
 
 ## `reviews`
@@ -76,6 +72,18 @@
 
 - index on `[user_id, product_id], unique: true`
 - A cart belongs to a user
+
+## `orders`
+
+| **column name** | **data type** | **details**               |
+|-----------------|---------------|---------------------------|
+| `id`            | integer       | not null, primary key     |
+| `user_id`       | integer       | not null, foreign key     |
+| `cart_id`       | integer       | not null, foreign key     |
+| `created_at`    | datetime      | not null                  |
+| `updated_at`    | datetime      | not null                  |
+- `user_id` references `users`
+- `cart_id` references `carts`
 
 ## `favorites`
 
