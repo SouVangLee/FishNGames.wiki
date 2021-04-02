@@ -24,13 +24,13 @@
 - `PATCH /api/cart/:id` - current user can update a product in their cart
 - `DELETE /api/cart/:id` - current user can remove a product from their cart
 
-### `review`
+### `reviews`
 - `GET /api/products/:product_id/reviews` - display all of the reviews for the product with the given id
 - `POST /api/products/:product_id/reviews` - current user can create a review for the product with the given id
 - `PATCH /api/products/:product_id/reviews/:id` - current user can edit their own review for the product with the given id
 - `DELETE /api/products/:product_id/reviews/:id` - current user can delete their own review for the product with the given id
 
-### `favorite`
+### `favorites`
 - `GET /api/favorites` - show's the current user's favorites list
 - `POST /api/favorites` - current user can add a product to their favorite's list
 - `DELETE /api/favorites/:id` - current user can remove a product from their favorite's list
