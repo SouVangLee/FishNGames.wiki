@@ -27,8 +27,6 @@
 | `created_at`    | datetime      | not null                 |
 | `updated_at`    | datetime      | not null                 |
 
-- index on `name`
-- index on `price`
 - A product belongs to a category
 - A product has many reviews
 
