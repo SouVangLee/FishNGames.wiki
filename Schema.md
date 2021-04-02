@@ -88,5 +88,5 @@
 | `updated_at`          | datetime      | not null                  |
 
 - `favorite_user_id` references `users`
-- `favorite_product_id references `products`
+- `favorite_product_id` references `products`
 - index on `[favorite_user_id, favorite_product_id], unique: true`
