@@ -25,15 +25,13 @@
 | `quantity`      | integer       | not null                 |
 | `rating`        | integer       | not null                 |
 | `description`   | text          | not null                 |
-| `category_id`   | integer       | not null, indexed        |
-| `seller_id`     | integer       | not null, indexed        |
+| `category_id`   | integer       | not null, foreign key    |
+| `seller_id`     | integer       | not null, foreign key    |
 | `created_at`    | datetime      | not null                 |
 | `updated_at`    | datetime      | not null                 |
 
 - index on `name`
 - index on `price`
-- index on `category_id`
-- index on `seller_id`
 - A product belongs to a category
 - A product belongs to a user(seller)
 - A product has many reviews
@@ -43,15 +41,13 @@
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
 | `review`        | text          | not null                  |
-| `product_id`    | integer       | not null, indexed         |
+| `product_id`    | integer       | not null, foreign key     |
 | `rating`        | integer       | not null, indexed         |
-| `reviewer_id`   | integer       | not null, indexed         |
+| `reviewer_id`   | integer       | not null, foreign key     |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-- index on `product_id`
 - index on `rating`
-- index on `reviewer_id`
 - index on `[product_id, reviewer_id] unique: true`
 - A review belongs to a user
 - A review belongs to a product
@@ -72,15 +68,13 @@
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
-| `user_id`       | integer       | not null, indexed, unique |
-| `product_id`    | integer       | not null, indexed, unique |
+| `user_id`       | integer       | not null, foreign key     |
+| `product_id`    | integer       | not null, foreign key     |
 | `quantity`      | integer       | not null                  |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-- index on `user_id, unique: true`
-- index on `product_id, unique: true`
-- index on `quantity`
+- index on `[user_id, product_id], unique: true`
 - A cart belongs to a user
 
 ## `favorites`
@@ -88,10 +82,11 @@
 | **column name**       | **data type** | **details**               |
 |-----------------------|---------------|---------------------------|
 | `id`                  | integer       | not null, primary key     |
-| `favorite_user_id`    | integer       | not null, indexed, unique |
-| `favorite_product_id` | integer       | not null, indexed, unique |
+| `favorite_user_id`    | integer       | not null, foreign key     |
+| `favorite_product_id` | integer       | not null, foreign key     |
 | `created_at`          | datetime      | not null                  |
 | `updated_at`          | datetime      | not null                  |
 
-- index on `favorite_user_id, unique: true`
-- index on `favorite_product_id, unique: true`
+- `favorite_user_id` references `users`
+- `favorite_product_id references `products`
+- index on `[favorite_user_id, favorite_product_id], unique: true`
