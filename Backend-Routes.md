@@ -14,9 +14,7 @@
 - `DELETE /api/session` - log out user
 
 ### `products`
-- `GET /api/products` - display all of the products in the database
-- `GET /api/categories/:category_id/products` - display all the products for the specified category
-- `GET /api/categories/:category_id/products/:id` - display the product with the given id
+- `GET /api/categories/:category_id/` - display all the products for the specified category
 - `GET /api/products/{search_input} - `displays all the products that match the search input
 
 ### `cart`
