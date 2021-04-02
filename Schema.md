@@ -25,15 +25,15 @@
 | `quantity`      | integer       | not null                 |
 | `rating`        | integer       | not null                 |
 | `description`   | text          | not null                 |
-| `category_id`   | integer       | not null, indexed, unique|
-| `seller_id`     | integer       | not null, indexed, unique|
+| `category_id`   | integer       | not null, indexed        |
+| `seller_id`     | integer       | not null, indexed        |
 | `created_at`    | datetime      | not null                 |
 | `updated_at`    | datetime      | not null                 |
 
 - index on `name`
 - index on `price`
-- index on `category_id, unique: true`
-- index on `seller_id, unique: true`
+- index on `category_id`
+- index on `seller_id`
 - A product belongs to a category
 - A product belongs to a user(seller)
 - A product has many reviews
