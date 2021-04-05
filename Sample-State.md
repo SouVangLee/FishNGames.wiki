@@ -5,14 +5,12 @@
     users: {
       1: {
         email: airbender@yahoo.com,
-        firstName: "Aang",
-        lastName: "Airbender"
+        name: "Aang",
       },
 
       2: {
         email: firenation@gmail.com,
-        firstName: "Zuko",
-        lastName: "Firebender"
+        name: "Zuko",
       }
     },
 
