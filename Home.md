@@ -2,7 +2,7 @@ Welcome to the FishNGames wiki!
 
 # FishNGames Design Documents
 
-[FishNGames Live- Soon to Come!](https://fish-n-games.herokuapp.com/#/)
+[FishNGames Live](https://fish-n-games.herokuapp.com/#/)
 
 - [MVP List](https://github.com/SouVangLee/FishNGames/wiki/MVP-List)
 - [Schema](https://github.com/SouVangLee/FishNGames/wiki/Schema)
