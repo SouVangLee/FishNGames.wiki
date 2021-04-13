@@ -18,9 +18,9 @@
 - `GET /api/products/{search_input} - `displays all the products that match the search input
 
 ### `cartItems`
-- `GET /api/cart` - display everything in the current user's cart
-- `PATCH /api/cart/:id` - current user can update a product in their cart
-- `DELETE /api/cart/:id` - current user can remove a product from their cart
+- `GET /api/cart_items` - fetches all of the items for the current user
+- `PATCH /api/cart_items/:id` - current user can update a product in their cart
+- `DELETE /api/cart_items/:id` - current user can remove a product from their cart
 
 ### `reviews`
 - `GET /api/products/:product_id` - display all of the reviews for the product with the given id
