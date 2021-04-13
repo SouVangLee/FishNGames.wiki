@@ -17,7 +17,7 @@
 - `GET /api/categories/:category_id/` - display all the products for the specified category
 - `GET /api/products/{search_input} - `displays all the products that match the search input
 
-### `cart`
+### `cartItems`
 - `GET /api/cart` - display everything in the current user's cart
 - `PATCH /api/cart/:id` - current user can update a product in their cart
 - `DELETE /api/cart/:id` - current user can remove a product from their cart
