@@ -105,7 +105,8 @@
   errors: {
     login: ["You have entered in an invalid email and/or password. Please try again."],
     signupForm: ["Please fill out the form completely!", "Password is too short", "Username is taken"],
-    cart: ["This item is currently out of stock.", "Your cart is currently empty!"],
+    review: ["Comment cannot be blank"],
+    cart: ["This item is currently out of stock.", "Your cart is currently empty!"]
   }
 }
 
