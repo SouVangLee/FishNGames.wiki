@@ -17,16 +17,17 @@
 - `GET /api/categories/:category_id/` - display all the products for the specified category
 - `GET /api/products/{search_input} - `displays all the products that match the search input
 
-### `cartItems`
-- `GET /api/cart_items` - fetches all of the items for the current user
-- `PATCH /api/cart_items/:id` - current user can update a product in their cart
-- `DELETE /api/cart_items/:id` - current user can remove a product from their cart
-
 ### `reviews`
 - `GET /api/products/:product_id` - display all of the reviews for the product with the given id
 - `POST /api/reviews/` - current user can create a review for the product with the given id
 - `PATCH /api/reviews/review_id` - current user can edit their own review for the product with the given id
 - `DELETE /api/reviews/review_id` - current user can delete their own review for the product with the given id
+- `SHOW /api/reviews/review_id` - fetch the current review from the database for that specific product
+
+### `cartItems`
+- `GET /api/cart_items` - fetches all of the items for the current user
+- `PATCH /api/cart_items/:id` - current user can update a product in their cart
+- `DELETE /api/cart_items/:id` - current user can remove a product from their cart
 
 ### `favorites`
 - `GET /api/favorites` - show's the current user's favorites list
